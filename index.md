@@ -81,7 +81,7 @@ layout: default
             <li>[10-2024] <u>ACM MM:</u> <span class="highlight-accent">Best Paper Nomination</span>, thanks to all co-authors!</li>
             <li>[07-2024] <u>ACM MM:</u> <span class="highlight-accent">Three</span> papers accepted, thanks to all co-authors!</li>
             <li>[Before 2024] <u>IEEE TMM:</u> <span class="highlight-accent">Two</span> paper accepted, thanks to all co-authors!</li>
-            <li>[Before 2024] <u>Champion:</u> Global Intelligent Network Competition (Rank 1)</li>
+            <li>[Before 2024] <u><span class="highlight-accent">Champion</span>:</u> Global Intelligent Network Competition (Rank 1)</li>
           </ul>
         </div>
       </div>
@@ -145,7 +145,7 @@ layout: default
               <b>Tongtong Feng</b>, Xin Wang, Wenwu Zhu
             </div>
             <div class="pub-authors">
-              < i> National Science Review (NSR, 中科院一区top, IF=18.1)</i>, 2026.
+              <i> National Science Review (NSR, 中科院一区top, IF=18.1)</i>, 2026.
             </div>
           </div>
         </div>
@@ -406,9 +406,9 @@ layout: default
       <div class="project-meta">
         <div>
           <div class="project-number">02 · AerialDojo Project</div>
-          <h2 class="project-name">AerialDojo: Open-World Aerial Object-Goal Search</h2>
+          <h2 class="project-name">AerialDojo-200K: Open-World Aerial Object-Goal Search</h2>
           <p class="project-description">
-            Aerial agents autonomously search for target objects through goal-driven, long-horizon exploration in unknown, large-scale, unstructured 3D environments, operating on high-level semantic goals without relying on detailed instructional guidance.
+            Aerial agents autonomously search for semantic objects through goal-driven, long-horizon exploration in unknown, large-scale, unstructured 3D environments, operating on high-level semantic goals without relying on detailed instructional guidance.
           </p>
           <div class="project-tags" aria-label="Dataset modalities">
             <span class="project-tag"><a href="https://huggingface.co/datasets/fengtt42/AerialDojo-200K/tree/main/AerialENVS">Simulator</a></span>
