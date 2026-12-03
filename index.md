@@ -66,21 +66,22 @@ layout: default
         <div class="col-lg-12 text-left">
           <h4 class="section-subheading news-heading">News</h4>
           <ul class="text-muted">
-            <li>[12-2026] <u>AAAI:</u> One Paper accepted, thanks to all co-authors!</li>
-            <li>[08-2026] <u>NSR:</u> One Paper accepted, thanks to all co-authors!</li>
+            <li>[11-2026] <u>AAAI:</u> One Paper accepted, thanks to all co-authors!</li>
+            <li>[09-2026] <u>NSR:</u> One Paper accepted, thanks to all co-authors!</li>
             <li>[07-2026] <u>科技导报:</u> One Paper accepted, thanks to all co-authors!</li>
             <li>[06-2026] <u>ACM MM:</u> One Paper accepted, thanks to all co-authors!</li>
             <li>[05-2026] <u>Springer:</u> One <span class="highlight-accent">book</span> accepted, thanks to all co-authors!</li>
             <li>[05-2026] <u>TMLR:</u> One paper accepted, thanks to all co-authors!</li>
             <li>[02-2026] <u>CVPR:</u> One paper accepted, thanks to all co-authors!</li>
             <li>[01-2026] <u>AAAI:</u> One paper accepted, thanks to all co-authors!</li>
-            <li>[01-2026] <u>IEEE CASM:</u> One paper accepted, thanks to all co-authors!</li>
+            <li>[12-2025] <u>IEEE CASM:</u> One paper accepted, thanks to all co-authors!</li>
             <li>[07-2025] <u>ACM MM:</u> One paper accepted, thanks to all co-authors!</li>
             <li>[05-2025] <u>ESWA:</u> One paper accepted, thanks to all co-authors!</li>
             <li>[02-2025] <u>AAAI:</u> One paper accepted, thanks to all co-authors!</li>
             <li>[10-2024] <u>ACM MM:</u> <span class="highlight-accent">Best Paper Nomination</span>, thanks to all co-authors!</li>
             <li>[07-2024] <u>ACM MM:</u> <span class="highlight-accent">Three</span> papers accepted, thanks to all co-authors!</li>
             <li>[Before 2024] <u>IEEE TMM:</u> <span class="highlight-accent">Two</span> paper accepted, thanks to all co-authors!</li>
+            <li>[Before 2024] <u>Champion:</u> Global Intelligent Network Competition (Rank 1)</li>
           </ul>
         </div>
       </div>
@@ -144,7 +145,7 @@ layout: default
               <b>Tongtong Feng</b>, Xin Wang, Wenwu Zhu
             </div>
             <div class="pub-authors">
-              <i>Nature Science Review (NSR, 中科院一区top, IF=18.1)</i>, 2026.
+              < i> National Science Review (NSR, 中科院一区top, IF=18.1)</i>, 2026.
             </div>
           </div>
         </div>
@@ -160,7 +161,7 @@ layout: default
               <b>Tongtong Feng</b>, Xin Wang, Zekai Zhou, Ren Wang, Yuwei Zhan, Guangyao Li, Qing Li, Wenwu Zhu
             </div>
             <div class="pub-authors">
-              <i>IEEE Transactions on Multimedia (TMM, CCF-A)</i>, 2026.
+              <i>IEEE Transactions on Multimedia (TMM, CCF-A, 中科院一区top)</i>, 2026.
             </div>
           </div>
         </div>
@@ -336,7 +337,7 @@ layout: default
               <b>Tongtong Feng</b>, Qi Qi, Jingyu Wang, Jianxin Liao, Jiangchuan Liu
             </div>
             <div class="pub-authors">
-              <i>IEEE Transaction on Multimedia (TMM, CCF-A)</i>, 2023.
+              <i>IEEE Transaction on Multimedia (TMM, CCF-A, 中科院一区top)</i>, 2023.
             </div>
           </div>
         </div>
@@ -352,8 +353,7 @@ layout: default
               <b>Tongtong Feng</b>, Haifeng Sun, Qi Qi, Jingyu Wang, Jianxin Liao
             </div>
             <div class="pub-authors">
-              <!-- <i>Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR)</i>, 2022. -->
-              <i>IEEE Transactions on Multimedia (TMM, CCF-A)</i>, 2020.
+              <i>IEEE Transactions on Multimedia (TMM, CCF-A, 中科院一区top)</i>, 2020.
             </div>
           </div>
         </div>
@@ -382,7 +382,7 @@ layout: default
           <div class="project-number">01 · U2UData Project</div>
           <h2 class="project-name">U2UDATA: Swarm-UAV Autonomous Flight</h2>
           <p class="project-description">
-            An integrated simulator, dataset, benchmark, and task suite designed for embodied long-horizon research in large-scale swarm-UAV environments.
+            An integrated simulator, task, dataset, benchmark, and model suite designed for swarm UAVs' autonomous flight in high-density, dynamic, and open natural environments.
           </p>
           <div class="project-tags" aria-label="Project features">
             <span class="project-tag"><a href="https://huggingface.co/datasets/fengtt42/U2USim-2/tree/main">U2USim+</a></span>
