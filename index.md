@@ -67,6 +67,7 @@ layout: default
           <h4 class="section-subheading news-heading">News</h4>
           <ul class="text-muted">
             <li>[11-2026] <u>AAAI:</u> One Paper accepted, thanks to all co-authors!</li>
+            <li>[10-2026] <u>Engineering AI:</u> One paper accepted, thanks to all co-authors!</li>
             <li>[09-2026] <u>NSR:</u> One Paper accepted, thanks to all co-authors!</li>
             <li>[07-2026] <u>科技导报:</u> One Paper accepted, thanks to all co-authors!</li>
             <li>[06-2026] <u>ACM MM:</u> One Paper accepted, thanks to all co-authors!</li>
