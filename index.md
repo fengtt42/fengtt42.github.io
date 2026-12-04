@@ -486,15 +486,21 @@ layout: default
     </div>
     <aside id="visitor-stats" aria-label="Visitor statistics">
       <div class="visitor-globe">
-        <script async src="https://www.stats4u.net/js/globe.js"
-                data-s4uid="494597402" data-size="168" data-lang="en"
+        <script defer src="https://www.stats4u.net/js/globe.js"
+                data-s4uid="494597402" data-size="184" data-lang="en"
                 data-ui="none" data-form="dots"></script>
+        <script defer src="{{ site.baseurl }}/static/js/visitor-country-labels.js?v={{ site.time | date: '%s' }}"></script>
       </div>
-      <a class="visitor-count" href="https://www.stats4u.net/live/494597402">
-        <span class="visitor-count-label">Page views</span>
-        <img class="visitor-total" src="https://www.stats4u.net/c/494597402-950.png?form=unterstrich&amp;dark=1&amp;c1=76c9cc&amp;c2=8bbaff&amp;plang=en"
-             referrerpolicy="origin" alt="Cumulative page views. Open visitor statistics for details.">
-      </a>
+      <div class="visitor-metrics">
+        <a class="visitor-count" href="https://www.stats4u.net/live/494597402">
+          <span class="visitor-count-label">Page views</span>
+          <img class="visitor-total" src="https://www.stats4u.net/c/494597402-950.png?form=unterstrich&amp;dark=1&amp;c1=76c9cc&amp;c2=8bbaff&amp;plang=en"
+               referrerpolicy="origin" alt="Cumulative page views. Open visitor statistics for details.">
+        </a>
+        <select id="visitor-country" aria-label="Show visitors by country on the globe" hidden>
+          <option value="">By country</option>
+        </select>
+      </div>
     </aside>
   </div>
 </section>
