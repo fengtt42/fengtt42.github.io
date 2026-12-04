@@ -590,3 +590,56 @@
 #contact > .container {
   padding-top: 24px;
 }
+
+#contact .contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2rem;
+}
+
+#visitor-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.visitor-globe {
+  text-align: center;
+  line-height: 1;
+}
+
+#contact .visitor-count {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  color: #c7d4e7;
+}
+
+.visitor-count-label {
+  margin-left: 1.4rem;
+  font: 700 0.7rem/1.4 Montserrat, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.visitor-total {
+  display: block;
+  width: auto;
+  height: 2.25rem;
+}
+
+@media (max-width: 767px) {
+  #contact .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  #visitor-stats {
+    justify-content: center;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(199, 212, 231, 0.2);
+  }
+}

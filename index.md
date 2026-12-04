@@ -473,29 +473,28 @@ layout: default
 
 <!-- Contact -->
 <section id="contact">
-  <div class="container">
-    <h2 class="section-heading text-uppercase">Contact</h2>
-    <div class="text-muted">
-      Email: fengtongtong@tsinghua.edu.cn
-      <br>
-      Address: FiT Building 4-305, Tsinghua University, Beijing, China
-      <br>
-      Post Code: 100084
+  <div class="container contact-layout">
+    <div class="contact-details">
+      <h2 class="section-heading text-uppercase">Contact</h2>
+      <div class="text-muted">
+        Email: fengtongtong@tsinghua.edu.cn
+        <br>
+        Address: FiT Building 4-305, Tsinghua University, Beijing, China
+        <br>
+        Post Code: 100084
+      </div>
     </div>
+    <aside id="visitor-stats" aria-label="Visitor statistics">
+      <div class="visitor-globe">
+        <script async src="https://www.stats4u.net/js/globe.js"
+                data-s4uid="494597402" data-size="168" data-lang="en"
+                data-ui="none" data-form="dots"></script>
+      </div>
+      <a class="visitor-count" href="https://www.stats4u.net/live/494597402">
+        <span class="visitor-count-label">Page views</span>
+        <img class="visitor-total" src="https://www.stats4u.net/c/494597402-950.png?form=unterstrich&amp;dark=1&amp;c1=76c9cc&amp;c2=8bbaff&amp;plang=en"
+             referrerpolicy="origin" alt="Cumulative page views. Open visitor statistics for details.">
+      </a>
+    </aside>
   </div>
 </section>
-
-<aside id="visitor-stats" class="container py-4 text-center" aria-labelledby="visitor-stats-heading">
-  <h2 id="visitor-stats-heading" class="h4 mb-3">
-    <a href="https://www.stats4u.net/live/494597402">Visitor statistics</a>
-  </h2>
-  <div>
-    <script async src="https://www.stats4u.net/js/globe.js"
-            data-s4uid="494597402" data-size="216" data-lang="en"
-            data-ui="none" data-form="dots"></script>
-  </div>
-  <a href="https://www.stats4u.net/live/494597402">
-    <img class="img-fluid mt-2" src="https://www.stats4u.net/c/494597402-950.png?form=panel&amp;el=3&amp;t=Page%20views&amp;pal=indigo&amp;plang=en"
-         referrerpolicy="origin" alt="Total page views. Open visitor statistics for details.">
-  </a>
-</aside>
