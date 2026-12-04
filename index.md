@@ -484,3 +484,18 @@ layout: default
     </div>
   </div>
 </section>
+
+<aside id="visitor-stats" class="container py-4 text-center" aria-labelledby="visitor-stats-heading">
+  <h2 id="visitor-stats-heading" class="h4 mb-3">
+    <a href="https://www.stats4u.net/live/494597402">Visitor statistics</a>
+  </h2>
+  <div>
+    <script async src="https://www.stats4u.net/js/globe.js"
+            data-s4uid="494597402" data-size="216" data-lang="en"
+            data-ui="none" data-form="dots"></script>
+  </div>
+  <a href="https://www.stats4u.net/live/494597402">
+    <img class="img-fluid mt-2" src="https://www.stats4u.net/c/494597402-950.png?form=panel&amp;el=3&amp;t=Page%20views&amp;pal=indigo&amp;plang=en"
+         referrerpolicy="origin" alt="Total page views. Open visitor statistics for details.">
+  </a>
+</aside>
