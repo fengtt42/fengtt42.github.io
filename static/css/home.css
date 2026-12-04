@@ -631,22 +631,6 @@
   height: 2.25rem;
 }
 
-.visitor-metrics {
-  display: grid;
-  justify-items: start;
-  gap: 0.65rem;
-}
-
-#visitor-country {
-  width: 8rem;
-  padding: 0.2rem 0.35rem;
-  color: #dbe6f7;
-  background-color: #1c2d40;
-  border: 1px solid #63768a;
-  border-radius: 0.3rem;
-  font: 0.78rem/1.4 system-ui, sans-serif;
-}
-
 @media (max-width: 767px) {
   #contact .contact-layout {
     grid-template-columns: minmax(0, 1fr);
