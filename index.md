@@ -124,7 +124,7 @@ layout: default
         </div>
         <div class="publication-right" >
           <div class="text-muted publication-content">
-            <h5 class="pub-title"><a href="">AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search</a></h5>
+            <h5 class="pub-title"><a href="https://arxiv.org/pdf/2612.42894v1">AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search</a></h5>
             <div class="pub-authors">
               <b>Tongtong Feng</b>, Binwei Zhang, Jingyan Shi, Xin Wang, Wenwu Zhu
             </div>
